@@ -1,0 +1,5 @@
+rootProject.name = 'UsageStatsApp'
+apply from: file("../node_modules/@react-native/gradle-plugin/settings.gradle.kts")
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
